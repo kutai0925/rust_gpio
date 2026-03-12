@@ -1,0 +1,9 @@
+[package]
+name = "rust_gpio"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rppal = {version = "0.22.1", features = ["hal"]}
+
+tokio = { version = "1", features = ["full"] }
